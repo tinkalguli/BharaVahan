@@ -8,6 +8,7 @@ Vertical card inspired by modern car-rental layouts, using BharaVahan purple bra
 |------|---------|
 | `public/brand/business-card-front.svg` | Front — logo, wordmark, Guwahati, car art |
 | `public/brand/business-card-back.svg` | Back — phone, email, site, WhatsApp QR |
+| `public/brand/whatsapp-qr.png` | QR image (embedded on back; works offline for print) |
 | `public/brand/business-card-print.svg` | Both sides on one sheet for home/office printing |
 
 ## Size
@@ -23,9 +24,9 @@ Vertical card inspired by modern car-rental layouts, using BharaVahan purple bra
 
 ## QR code
 
-The back card loads a WhatsApp QR from the network the first time you open it. For offline print files, open the back SVG once while online, then export PDF so the QR is embedded.
+The back card uses `public/brand/whatsapp-qr.png` (same folder as the SVG). Replace that PNG if you change the link; keep it **square** and at least **500×500 px** for sharp print.
 
-WhatsApp link: `https://wa.me/918638732673`
+Target link: `https://wa.me/918638732673` (or your site URL — scan once before printing).
 
 ## Customize
 
