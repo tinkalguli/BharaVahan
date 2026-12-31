@@ -1,0 +1,23 @@
+{
+  "name": "BharaVahan Car Rental",
+  "short_name": "BharaVahan",
+  "description": "Premium self-drive and chauffeur car rental",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6fc",
+  "theme_color": "#f8f6fc",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/logo-mark.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

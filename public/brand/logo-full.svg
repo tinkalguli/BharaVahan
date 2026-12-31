@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 48" fill="none" aria-hidden="true">
+  <g transform="translate(24 24) scale(0.09375) translate(-256 -256)">
+    <defs>
+      <linearGradient id="sw-rim-grad" x1="256" y1="24" x2="256" y2="488" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#4b4b4f"/>
+        <stop offset="22%" stop-color="#2a2a2e"/>
+        <stop offset="55%" stop-color="#1a1a1d"/>
+        <stop offset="100%" stop-color="#0f0f11"/>
+      </linearGradient>
+      <linearGradient id="sw-spoke-grad" x1="0" y1="68" x2="0" y2="188" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#8b5cf6"/>
+        <stop offset="45%" stop-color="#7c3aed"/>
+        <stop offset="100%" stop-color="#5b21b6"/>
+      </linearGradient>
+      <radialGradient id="sw-hub-grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 250) scale(58)">
+        <stop offset="0%" stop-color="#a78bfa"/>
+        <stop offset="55%" stop-color="#7c3aed"/>
+        <stop offset="100%" stop-color="#4c1d95"/>
+      </radialGradient>
+      <radialGradient id="sw-horn-grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 254) scale(22)">
+        <stop offset="0%" stop-color="#6d28d9"/>
+        <stop offset="100%" stop-color="#3b0764"/>
+      </radialGradient>
+    </defs>
+    <path d="M256 18a238 238 0 1 1-.02 0v52a186 186 0 1 0 .02 0V18z" fill="url(#sw-rim-grad)" stroke="#0a0a0a" stroke-width="6" stroke-linejoin="round"/>
+    <g transform="translate(256 256)">
+      <g transform="rotate(90)">
+        <path d="M -20 68 L 20 68 L 32 188 L -32 188 Z" fill="#1c1c1f" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -8 78 L 8 78 L 12 120 L -12 120 Z" fill="#d4d4d8" opacity="0.55"/>
+      </g>
+      <g transform="rotate(210)">
+        <path d="M -20 68 L 20 68 L 32 188 L -32 188 Z" fill="url(#sw-spoke-grad)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -8 78 L 8 78 L 12 120 L -12 120 Z" fill="#ddd6fe" opacity="0.55"/>
+      </g>
+      <g transform="rotate(330)">
+        <path d="M -20 68 L 20 68 L 32 188 L -32 188 Z" fill="url(#sw-spoke-grad)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -8 78 L 8 78 L 12 120 L -12 120 Z" fill="#ddd6fe" opacity="0.55"/>
+      </g>
+    </g>
+    <g transform="translate(256 256)">
+      <g transform="rotate(210) translate(0 198)">
+        <rect x="-22" y="-18" width="44" height="36" rx="10" fill="#7c3aed" stroke="#0a0a0a" stroke-width="3"/>
+      </g>
+      <g transform="rotate(330) translate(0 198)">
+        <rect x="-22" y="-18" width="44" height="36" rx="10" fill="#7c3aed" stroke="#0a0a0a" stroke-width="3"/>
+      </g>
+      <g transform="rotate(90) translate(0 198)">
+        <rect x="-26" y="-16" width="52" height="32" rx="10" fill="#27272a" stroke="#0a0a0a" stroke-width="3"/>
+      </g>
+    </g>
+    <circle cx="256" cy="256" r="66" fill="url(#sw-hub-grad)" stroke="#0a0a0a" stroke-width="5"/>
+    <circle cx="256" cy="256" r="50" fill="#18181b" stroke="#3f3f46" stroke-width="3"/>
+    <circle cx="256" cy="256" r="34" fill="#0a0a0a" stroke="#27272a" stroke-width="2"/>
+    <circle cx="256" cy="256" r="22" fill="url(#sw-horn-grad)" stroke="#0a0a0a" stroke-width="3"/>
+    <ellipse cx="256" cy="264" rx="12" ry="6" fill="#000" opacity="0.35"/>
+    <circle cx="298" cy="256" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+    <circle cx="269" cy="296" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+    <circle cx="222" cy="281" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+    <circle cx="222" cy="231" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+    <circle cx="269" cy="216" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+  </g>
+  <text x="52" y="31" font-family="DM Sans, system-ui, sans-serif" font-weight="700" font-size="26" fill="#1a1625" letter-spacing="-0.03em">bhara</text>
+  <text x="132" y="31" font-family="DM Sans, system-ui, sans-serif" font-weight="500" font-size="26" fill="#7c3aed" letter-spacing="-0.03em">vahan</text>
+</svg>

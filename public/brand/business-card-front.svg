@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54mm" height="90mm" viewBox="0 0 360 600" fill="none">
+  <title>BharaVahan business card — front</title>
+  <rect width="360" height="600" fill="#0a0a0a"/>
+  <path d="M-16 72 Q100 24 188 88" stroke="#7c3aed" stroke-width="2.5" fill="none" opacity="0.85"/>
+  <path d="M376 528 Q252 576 128 512" stroke="#7c3aed" stroke-width="2.5" fill="none" opacity="0.85"/>
+  <circle cx="292" cy="76" r="44" fill="#ffffff"/>
+  <circle cx="266" cy="92" r="22" fill="#7c3aed"/>
+  <circle cx="48" cy="532" r="14" fill="#7c3aed"/>
+  <circle cx="312" cy="552" r="18" fill="#7c3aed"/>
+  <path d="M0 448 A120 120 0 0 1 0 600 H0 Z" fill="#f8f6fc" opacity="0.92"/>
+  <g fill="#ffffff" opacity="0.88">
+    <path d="M24 32 L34 42 L24 52 L27 42 Z"/>
+    <path d="M38 32 L48 42 L38 52 L41 42 Z"/>
+    <path d="M52 32 L62 42 L52 52 L55 42 Z"/>
+    <path d="M66 32 L76 42 L66 52 L69 42 Z"/>
+  </g>
+
+  <defs>
+    <linearGradient id="bc-rim-grad" x1="256" y1="24" x2="256" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4b4b4f"/>
+      <stop offset="22%" stop-color="#2a2a2e"/>
+      <stop offset="55%" stop-color="#1a1a1d"/>
+      <stop offset="100%" stop-color="#0f0f11"/>
+    </linearGradient>
+    <linearGradient id="bc-spoke-grad" x1="0" y1="68" x2="0" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="45%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#5b21b6"/>
+    </linearGradient>
+    <radialGradient id="bc-hub-grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 250) scale(58)">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </radialGradient>
+    <radialGradient id="bc-horn-grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 254) scale(22)">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Brand lockup (same as website header) -->
+  <rect x="24" y="198" width="312" height="132" rx="4" fill="none" stroke="#7c3aed" stroke-width="2.5" opacity="0.85"/>
+  <g transform="translate(44 214)">
+    <g transform="scale(0.195) translate(0 0)">
+      <path d="M256 18a238 238 0 1 1-.02 0v52a186 186 0 1 0 .02 0V18z" fill="url(#bc-rim-grad)" stroke="#0a0a0a" stroke-width="6" stroke-linejoin="round"/>
+      <g transform="translate(256 256)">
+        <g transform="rotate(90)">
+          <path d="M -20 68 L 20 68 L 32 188 L -32 188 Z" fill="#1c1c1f" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M -8 78 L 8 78 L 12 120 L -12 120 Z" fill="#d4d4d8" opacity="0.55"/>
+        </g>
+        <g transform="rotate(210)">
+          <path d="M -20 68 L 20 68 L 32 188 L -32 188 Z" fill="url(#bc-spoke-grad)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M -8 78 L 8 78 L 12 120 L -12 120 Z" fill="#ddd6fe" opacity="0.55"/>
+        </g>
+        <g transform="rotate(330)">
+          <path d="M -20 68 L 20 68 L 32 188 L -32 188 Z" fill="url(#bc-spoke-grad)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M -8 78 L 8 78 L 12 120 L -12 120 Z" fill="#ddd6fe" opacity="0.55"/>
+        </g>
+      </g>
+      <g transform="translate(256 256)">
+        <g transform="rotate(210) translate(0 198)">
+          <rect x="-22" y="-18" width="44" height="36" rx="10" fill="#7c3aed" stroke="#0a0a0a" stroke-width="3"/>
+        </g>
+        <g transform="rotate(330) translate(0 198)">
+          <rect x="-22" y="-18" width="44" height="36" rx="10" fill="#7c3aed" stroke="#0a0a0a" stroke-width="3"/>
+        </g>
+        <g transform="rotate(90) translate(0 198)">
+          <rect x="-26" y="-16" width="52" height="32" rx="10" fill="#27272a" stroke="#0a0a0a" stroke-width="3"/>
+        </g>
+      </g>
+      <circle cx="256" cy="256" r="66" fill="url(#bc-hub-grad)" stroke="#0a0a0a" stroke-width="5"/>
+      <circle cx="256" cy="256" r="50" fill="#18181b" stroke="#3f3f46" stroke-width="3"/>
+      <circle cx="256" cy="256" r="34" fill="#0a0a0a" stroke="#27272a" stroke-width="2"/>
+      <circle cx="256" cy="256" r="22" fill="url(#bc-horn-grad)" stroke="#0a0a0a" stroke-width="3"/>
+      <ellipse cx="256" cy="264" rx="12" ry="6" fill="#000" opacity="0.35"/>
+      <circle cx="298" cy="256" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+      <circle cx="269" cy="296" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+      <circle cx="222" cy="281" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+      <circle cx="222" cy="231" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+      <circle cx="269" cy="216" r="4" fill="#3f3f46" stroke="#0a0a0a" stroke-width="1.5"/>
+    </g>
+    <text x="108" y="58" font-family="DM Sans, system-ui, sans-serif" font-size="34" letter-spacing="-0.03em">
+      <tspan font-weight="700" fill="#ffffff">bhara</tspan><tspan font-weight="500" fill="#a78bfa">vahan</tspan>
+    </text>
+  </g>
+
+  <text x="180" y="368" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-weight="600" font-size="12" fill="#e9d5ff" letter-spacing="0.28em">CAR RENTAL</text>
+  <text x="180" y="394" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-weight="500" font-size="11" fill="#ffffff" opacity="0.85" letter-spacing="0.22em">GUWAHATI</text>
+
+  <g transform="translate(32 448)">
+    <ellipse cx="118" cy="108" rx="120" ry="24" fill="#000" opacity="0.25"/>
+    <path d="M36 88 Q50 52 92 48 H188 Q228 48 250 78 L264 100 Q270 108 260 114 H64 Q44 114 36 98 Z" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2"/>
+    <path d="M94 50 H193 Q214 50 226 68 L238 88 H106 Z" fill="#18181b" opacity="0.5"/>
+    <rect x="108" y="54" width="72" height="28" rx="5" fill="#7c3aed" opacity="0.3"/>
+    <circle cx="82" cy="112" r="20" fill="#27272a" stroke="#52525b" stroke-width="2.5"/>
+    <circle cx="82" cy="112" r="9" fill="#71717a"/>
+    <circle cx="222" cy="112" r="20" fill="#27272a" stroke="#52525b" stroke-width="2.5"/>
+    <circle cx="222" cy="112" r="9" fill="#71717a"/>
+  </g>
+</svg>

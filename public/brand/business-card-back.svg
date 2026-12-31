@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="54mm" height="90mm" viewBox="0 0 360 600" fill="none">
+  <title>BharaVahan business card — back</title>
+  <rect width="360" height="600" fill="#ffffff"/>
+  <circle cx="72" cy="72" r="48" fill="#0a0a0a"/>
+  <circle cx="98" cy="52" r="22" fill="#7c3aed"/>
+  <path d="M300 40 Q340 100 320 160" stroke="#7c3aed" stroke-width="3" fill="none"/>
+  <circle cx="28" cy="540" r="20" fill="#fbbf24"/>
+  <path d="M20 560 Q80 580 140 560" stroke="#7c3aed" stroke-width="2.5" fill="none"/>
+  <path d="M360 480 A80 80 0 0 0 280 560 L360 560 Z" fill="#0a0a0a"/>
+  <text x="180" y="200" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-weight="700" font-size="32" fill="#1a1625">BharaVahan</text>
+  <text x="180" y="232" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-weight="600" font-size="13" fill="#7c3aed" letter-spacing="0.2em">CAR RENTAL</text>
+  <text x="180" y="280" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="15" fill="#1a1625">
+    <tspan font-weight="600">WhatsApp</tspan>
+    <tspan>  +91 86387 32673</tspan>
+  </text>
+  <text x="180" y="312" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="14" fill="#1a1625">support@bharavahan.com</text>
+  <text x="180" y="344" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="14" fill="#1a1625">www.bharavahan.com</text>
+  <text x="180" y="376" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="13" fill="#52525b">Guwahati, Assam</text>
+  <text x="180" y="404" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="11" fill="#71717a">Self-drive · Chauffeur · Airport · Outstation</text>
+  <!-- WhatsApp chat QR -->
+  <rect x="105" y="430" width="150" height="150" rx="8" fill="#f8f6fc" stroke="#e9d5ff" stroke-width="2"/>
+  <image
+    x="110"
+    y="435"
+    width="140"
+    height="140"
+    href="https://api.qrserver.com/v1/create-qr-code/?size=280x280&amp;data=https%3A%2F%2Fwa.me%2F918638732673"
+    xlink:href="https://api.qrserver.com/v1/create-qr-code/?size=280x280&amp;data=https%3A%2F%2Fwa.me%2F918638732673"
+  />
+  <text x="180" y="598" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="9" fill="#a1a1aa">Scan to chat on WhatsApp</text>
+</svg>
